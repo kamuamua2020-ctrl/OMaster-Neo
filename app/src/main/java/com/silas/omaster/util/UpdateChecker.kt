@@ -27,13 +27,14 @@ object UpdateChecker {
     private const val TAG = "UpdateChecker"
 
     // GitHub 配置
-    private const val GITHUB_OWNER = "iCurrer"
-    private const val GITHUB_REPO = "OMaster"
+    private const val GITHUB_OWNER = "kamuamua2020-ctrl"
+    private const val GITHUB_REPO = "OMaster-Neo"
     private const val GITHUB_API_URL = "https://api.github.com/repos/$GITHUB_OWNER/$GITHUB_REPO/releases/latest"
 
     // Gitee 配置
-    private const val GITEE_OWNER = "qiublog"
-    private const val GITEE_REPO = "OMaster"
+    // Neo 版没有 Gitee 镜像：指向同名仓库，404 时按“无更新”处理，避免拿到上游 OMaster 的更新
+    private const val GITEE_OWNER = "kamuamua2020-ctrl"
+    private const val GITEE_REPO = "OMaster-Neo"
     private const val GITEE_API_URL = "https://gitee.com/api/v5/repos/$GITEE_OWNER/$GITEE_REPO/releases/latest"
 
     data class UpdateInfo(
@@ -54,7 +55,7 @@ object UpdateChecker {
     suspend fun checkUpdate(
         context: Context,
         currentVersionCode: Int,
-        channel: UpdateChannel = UpdateChannel.GITEE
+        channel: UpdateChannel = UpdateChannel.GITHUB
     ): UpdateInfo? = withContext(Dispatchers.IO) {
         return@withContext when (channel) {
             UpdateChannel.GITEE -> checkGiteeUpdate(context, currentVersionCode)

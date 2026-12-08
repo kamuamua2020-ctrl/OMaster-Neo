@@ -286,11 +286,11 @@ class ConfigCenter private constructor(context: Context) {
         }
 
     private fun loadUpdateChannel(): UpdateChannel {
-        val value = prefs.getString(KEY_UPDATE_CHANNEL, UpdateChannel.GITEE.name)
+        val value = prefs.getString(KEY_UPDATE_CHANNEL, UpdateChannel.GITHUB.name)
         return try {
-            UpdateChannel.valueOf(value ?: UpdateChannel.GITEE.name)
+            UpdateChannel.valueOf(value ?: UpdateChannel.GITHUB.name)
         } catch (e: Exception) {
-            UpdateChannel.GITEE
+            UpdateChannel.GITHUB
         }
     }
 
