@@ -1,0 +1,862 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 9.2.0" type="baseline" client="gradle" dependencies="false" name="AGP (9.2.0)" variant="fatal" version="9.2.0">
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_today_color&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_today_color&quot;>今日の色&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="435"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_draw_card&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_draw_card&quot;>カードを引く&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="436"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_shooting_guide&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_shooting_guide&quot;>撮影ガイド&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="438"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_complete_challenge&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_complete_challenge&quot;>チャレンジを完了&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="439"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_completed&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_completed&quot;>完了済み&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="440"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_color_card&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_color_card&quot;>カラーカード&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="441"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_my_colors&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_my_colors&quot;>マイカラー&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="442"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_favorites&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_favorites&quot;>お気に入り&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="443"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_no_favorites&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_no_favorites&quot;>まだお気に入りのカラーがありません&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="444"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_favorite_hint&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_favorite_hint&quot;>カラーカードをお気に入りに追加してコレクションを作成&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="445"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_unlock_achievement&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_unlock_achievement&quot;>実績をアンロック&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="446"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_palette_extracted&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_palette_extracted&quot;>パレットを抽出しました&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="447"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_colors_count&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_colors_count&quot;>%1$d 色&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="448"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_share&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_share&quot;>シェア&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="449"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_share_title&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_share_title&quot;>今日の色のインスピレーション&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="450"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_share_text&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_share_text&quot;>今日の色は「%1$s」、HEX: %2$s。一緒にColor Walkを始めましょう！&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="451"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_save&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_save&quot;>保存&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="452"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_saved&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_saved&quot;>カラーカードを保存しました&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="453"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_favorite&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_favorite&quot;>お気に入り&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="454"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_favorited&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_favorited&quot;>お気に入り済み&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="455"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_unfavorited&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_unfavorited&quot;>お気に入りを解除しました&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="456"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_delete&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_delete&quot;>削除&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="457"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_delete_confirm&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_delete_confirm&quot;>このカラーカードを削除してもよろしいですか？&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="458"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_deleted&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_deleted&quot;>削除しました&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="459"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_no_records&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_no_records&quot;>まだカラーカードがありません&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="460"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_start_hint&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_start_hint&quot;>今日のカラーカードを引いて始めましょう&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="461"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_tap_to_flip&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_tap_to_flip&quot;>タップして裏返す&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="462"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_guide_close&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_guide_close&quot;>閉じる&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="464"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_guide_fullscreen&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_guide_fullscreen&quot;>全画面&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="465"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_guide_exit_fullscreen&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_guide_exit_fullscreen&quot;>全画面を終了&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="466"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_guide_tip&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_guide_tip&quot;>ヒント: 同じ色の異なる深さを探すか、補色を使用してコントラストを作り出してください&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="473"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_card_color_name&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_card_color_name&quot;>色名&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="474"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_card_hex&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_card_hex&quot;>HEX&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="475"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_card_rgb&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_card_rgb&quot;>RGB&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="476"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_card_date&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_card_date&quot;>日付&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="477"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_card_challenge&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_card_challenge&quot;>チャレンジ&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="478"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_achievement_first_step&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_achievement_first_step&quot;>ファーストステップ&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="479"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_achievement_first_step_desc&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_achievement_first_step_desc&quot;>最初のカラーカードを引く&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="480"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_achievement_collector&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_achievement_collector&quot;>コレクター&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="481"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_achievement_collector_desc&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_achievement_collector_desc&quot;>10枚のカラーカードを収集&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="482"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_achievement_persistence&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_achievement_persistence&quot;>継続力&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="483"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_achievement_persistence_desc&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_achievement_persistence_desc&quot;>7日連続でチェックイン&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="484"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_achievement_master&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_achievement_master&quot;>カラーマスター&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="485"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_achievement_master_desc&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_achievement_master_desc&quot;>30枚のカラーカードを収集&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="486"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_challenge_prefix&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_challenge_prefix&quot;>今日のミッション：&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="487"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_no_challenge&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_no_challenge&quot;>今日のチャレンジはありません、まずカードを引いてください&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="488"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;colorwalk_public_palette&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;colorwalk_public_palette&quot;>公開パレット&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="489"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_title&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_title&quot;>Shutter Diary&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="492"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_subtitle&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_subtitle&quot;>あなたの撮影習慣を記録&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="493"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_today_status&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_today_status&quot;>今日のステータス&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="494"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_check_in&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_check_in&quot;>チェックイン&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="495"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_checked_in&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_checked_in&quot;>チェックイン済み&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="496"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_consecutive_days&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_consecutive_days&quot;>連続 %1$d 日&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="497"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_total_days&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_total_days&quot;>累計 %1$d 日&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="498"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_weekly_stats&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_weekly_stats&quot;>週間統計&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="499"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_monthly_calendar&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_monthly_calendar&quot;>月間カレンダー&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="500"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_no_records&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_no_records&quot;>まだ記録がありません&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="501"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_start_hint&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_start_hint&quot;>今日のチェックインから始めて、撮影習慣を育てましょう&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="502"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_activity_draw&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_activity_draw&quot;>カラーカードを描画&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="503"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_activity_challenge&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_activity_challenge&quot;>チャレンジを完了&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="504"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_activity_favorite&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_activity_favorite&quot;>インスピレーションを保存&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="505"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_activity_visit&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_activity_visit&quot;>チェックイン&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="506"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_view_detail&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_view_detail&quot;>詳細を表示&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="507"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_mark_complete&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_mark_complete&quot;>完了としてマーク&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="508"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_marked&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_marked&quot;>マーク済み&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="509"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_achievement&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_achievement&quot;>実績&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="510"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_achievement_collector&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_achievement_collector&quot;>コレクター&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="511"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_achievement_collector_desc&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_achievement_collector_desc&quot;>7日間の記録を完了&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="512"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_achievement_enthusiast&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_achievement_enthusiast&quot;>愛好家&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="513"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_achievement_enthusiast_desc&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_achievement_enthusiast_desc&quot;>30日間の記録を完了&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="514"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_achievement_master&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_achievement_master&quot;>マスター&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="515"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_achievement_master_desc&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_achievement_master_desc&quot;>100日間の記録を完了&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="516"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_share&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_share&quot;>シェア&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="517"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_share_title&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_share_title&quot;>私のShutter Diary&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="518"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;shutter_diary_share_text&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;shutter_diary_share_text&quot;>OMasterで %1$d 日間の撮影習慣を記録しました！一緒に始めましょう！&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="519"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;checkin_calendar_title&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;checkin_calendar_title&quot;>カレンダー&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="520"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;checkin_calendar_close&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;checkin_calendar_close&quot;>閉じる&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="521"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ExtraTranslation"
+        message="&quot;checkin_calendar_prev_month&quot; is translated here but not found in default locale"
+        errorLine1="    &lt;string name=&quot;checkin_calendar_prev_month&quot;>前月&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-ja/strings.xml"
+            line="522"
+            column="13"/>
+    </issue>
+
+</issues>

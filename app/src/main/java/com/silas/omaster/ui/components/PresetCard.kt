@@ -1,0 +1,305 @@
+package com.silas.omaster.ui.components
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import com.itos.coui.backdrop.couiBackdrop
+import com.itos.coui.backdrop.rememberCouiBackdrop
+import com.silas.omaster.ui.components.CouiIconButton
+import com.silas.omaster.ui.components.LocalCouiStyleEnabled
+import com.silas.omaster.ui.components.glass.GlassButton
+import com.silas.omaster.ui.components.glass.GlassEffectConfig
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.outlined.FavoriteBorder
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.silas.omaster.R
+import com.silas.omaster.model.MasterPreset
+import com.silas.omaster.ui.theme.CardBorderHighlight
+import com.silas.omaster.ui.theme.CardBorderLight
+import com.silas.omaster.ui.theme.GlassColors
+import com.silas.omaster.ui.theme.OffWhite
+import com.silas.omaster.ui.theme.PureBlack
+import com.silas.omaster.ui.theme.themedCardBackground
+import com.silas.omaster.ui.theme.themedTextSecondary
+import com.silas.omaster.ui.theme.themedBorderLight
+import com.silas.omaster.util.PresetI18n
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
+import com.silas.omaster.util.perform
+
+@Composable
+fun PresetCard(
+    preset: MasterPreset,
+    onClick: () -> Unit,
+    onFavoriteClick: () -> Unit = {},
+    onDeleteClick: () -> Unit = {},
+    showFavoriteButton: Boolean = false,
+    showDeleteButton: Boolean = false,
+    modifier: Modifier = Modifier,
+    imageHeight: Int = 200,
+    usePremiumGlass: Boolean = true
+) {
+    val interactionSource = remember { MutableInteractionSource() }
+    val isPressed by interactionSource.collectIsPressedAsState()
+    val haptic = LocalHapticFeedback.current
+
+    Card(
+        modifier = modifier
+            .fillMaxWidth()
+            .clickable(
+                interactionSource = interactionSource,
+                indication = null,
+                onClick = onClick
+            ),
+        shape = RoundedCornerShape(12.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = Color.Transparent
+        )
+    ) {
+        Box {
+            // 卡片图片即背景源：爱心/删除按钮的凝光材质直接采样底图
+            val cardBackdrop = if (LocalCouiStyleEnabled.current) rememberCouiBackdrop() else null
+
+            // 图片区域
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(imageHeight.dp)
+                    .border(
+                        width = if (isPressed) 1.5.dp else 1.dp,
+                        color = if (isPressed)
+                            MaterialTheme.colorScheme.primary.copy(alpha = 0.7f)
+                        else
+                            themedBorderLight(),
+                        shape = RoundedCornerShape(12.dp)
+                    )
+                    .clip(RoundedCornerShape(12.dp))
+            ) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .then(
+                            if (cardBackdrop != null) Modifier.couiBackdrop(cardBackdrop) else Modifier
+                        )
+                ) {
+                    PresetImage(
+                        preset = preset,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
+
+                if (showFavoriteButton && cardBackdrop != null) {
+                    CouiIconButton(
+                        icon = if (preset.isFavorite) Icons.Filled.Favorite else Icons.Outlined.FavoriteBorder,
+                        contentDescription = if (preset.isFavorite) {
+                            stringResource(R.string.preset_favorited)
+                        } else {
+                            stringResource(R.string.preset_favorite)
+                        },
+                        tint = if (preset.isFavorite) MaterialTheme.colorScheme.primary else Color.White,
+                        externalBackdrop = cardBackdrop,
+                        onClick = {
+                            haptic.perform(HapticFeedbackType.ToggleOn)
+                            onFavoriteClick()
+                        },
+                        modifier = Modifier
+                            .align(Alignment.TopEnd)
+                            .padding(8.dp)
+                    )
+                }
+
+                if (showFavoriteButton && cardBackdrop == null) {
+                    GlassButton(
+                        isActive = preset.isFavorite,
+                        glowColor = MaterialTheme.colorScheme.primary,
+                        isPremium = usePremiumGlass,
+                        size = 36.dp,
+                        config = GlassEffectConfig.DefaultButton,
+                        dragEnabled = true,
+                        modifier = Modifier
+                            .align(Alignment.TopEnd)
+                            .padding(8.dp),
+                        onClick = {
+                            haptic.perform(HapticFeedbackType.ToggleOn)
+                            onFavoriteClick()
+                        }
+                    ) {
+                        Icon(
+                            imageVector = if (preset.isFavorite) Icons.Filled.Favorite else Icons.Outlined.FavoriteBorder,
+                            contentDescription = if (preset.isFavorite) {
+                                stringResource(R.string.preset_favorited)
+                            } else {
+                                stringResource(R.string.preset_favorite)
+                            },
+                            tint = if (preset.isFavorite) MaterialTheme.colorScheme.primary else Color.White,
+                            modifier = Modifier.size(18.dp)
+                        )
+                    }
+                }
+
+                if (showDeleteButton && preset.isCustom && cardBackdrop != null) {
+                    CouiIconButton(
+                        icon = Icons.Filled.Delete,
+                        contentDescription = stringResource(R.string.preset_delete),
+                        tint = Color.White,
+                        externalBackdrop = cardBackdrop,
+                        onClick = {
+                            haptic.perform(HapticFeedbackType.Confirm)
+                            onDeleteClick()
+                        },
+                        modifier = Modifier
+                            .align(Alignment.TopStart)
+                            .padding(8.dp)
+                    )
+                }
+
+                if (showDeleteButton && preset.isCustom && cardBackdrop == null) {
+                    GlassButton(
+                        isActive = false,
+                        glowColor = MaterialTheme.colorScheme.error,
+                        isPremium = usePremiumGlass,
+                        size = 36.dp,
+                        dragEnabled = true,
+                        modifier = Modifier
+                            .align(Alignment.TopStart)
+                            .padding(8.dp),
+                        onClick = {
+                            haptic.perform(HapticFeedbackType.Confirm)
+                            onDeleteClick()
+                        }
+                    ) {
+                        Icon(
+                            imageVector = Icons.Filled.Delete,
+                            contentDescription = stringResource(R.string.preset_delete),
+                            tint = Color.White,
+                            modifier = Modifier.size(18.dp)
+                        )
+                    }
+                }
+
+                if (preset.isNew) {
+                    Box(
+                        modifier = Modifier
+                            .align(Alignment.TopStart)
+                            .padding(8.dp)
+                            .background(
+                                brush = Brush.linearGradient(
+                                    colors = listOf(
+                                        MaterialTheme.colorScheme.primary.copy(alpha = 0.9f),
+                                        MaterialTheme.colorScheme.tertiary.copy(alpha = 0.7f)
+                                    )
+                                ),
+                                shape = RoundedCornerShape(6.dp)
+                            )
+                            .border(
+                                width = 0.5.dp,
+                                color = themedBorderLight(),
+                                shape = RoundedCornerShape(6.dp)
+                            )
+                            .padding(horizontal = 10.dp, vertical = 5.dp)
+                    ) {
+                        Text(
+                            text = stringResource(R.string.preset_new),
+                            fontSize = 10.sp,
+                            color = OffWhite,
+                            fontWeight = FontWeight.Bold,
+                            letterSpacing = 0.5.sp
+                        )
+                    }
+                }
+            }
+
+            // 玻璃质感文字区域 - 叠加在图片底部
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .align(Alignment.BottomCenter)
+                    .clip(RoundedCornerShape(bottomStart = 12.dp, bottomEnd = 12.dp))
+                    .background(
+                        brush = Brush.verticalGradient(
+                            colors = listOf(
+                                Color.Transparent,
+                                Color.Black.copy(alpha = 0.5f),
+                                Color.Black.copy(alpha = 0.75f)
+                            ),
+                            startY = 0f,
+                            endY = Float.POSITIVE_INFINITY
+                        )
+                    )
+                    .padding(horizontal = 16.dp, vertical = 12.dp)
+            ) {
+                Text(
+                    text = PresetI18n.getLocalizedPresetName(preset.name),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = OffWhite,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+        }
+    }
+}
+
+@Composable
+fun PresetCardPlaceholder(
+    modifier: Modifier = Modifier
+) {
+    Card(
+        modifier = modifier
+            .fillMaxWidth()
+            .height(250.dp)
+            .border(
+                width = 1.dp,
+                color = themedBorderLight(),
+                shape = RoundedCornerShape(12.dp)
+            ),
+        shape = RoundedCornerShape(12.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = themedCardBackground()
+        )
+    ) {
+        Box(
+            modifier = Modifier.fillMaxWidth(),
+            contentAlignment = Alignment.Center
+        ) {
+            Text(
+                text = stringResource(R.string.empty_no_data),
+                style = MaterialTheme.typography.bodyMedium,
+                color = themedTextSecondary()
+            )
+        }
+    }
+}
