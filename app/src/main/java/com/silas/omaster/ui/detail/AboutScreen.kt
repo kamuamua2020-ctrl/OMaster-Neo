@@ -697,7 +697,7 @@ private fun ProjectCard(context: android.content.Context) {
         ),
         shape = RoundedCornerShape(16.dp),
         onClick = {
-            val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/KaMuaMua/OMaster-Neo"))
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/KaMuaMua2020/OMaster-Neo"))
             context.startActivity(intent)
         }
     ) {
@@ -737,7 +737,7 @@ private fun ProjectCard(context: android.content.Context) {
                     )
                     Spacer(modifier = Modifier.height(2.dp))
                     Text(
-                        text = "GitHub - KaMuaMua/OMaster-Neo",
+                        text = "GitHub - KaMuaMua2020/OMaster-Neo",
                         style = MaterialTheme.typography.bodySmall,
                         color = themedTextSecondary().copy(alpha = 0.6f)
                     )
